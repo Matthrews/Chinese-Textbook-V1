@@ -1,0 +1,299 @@
+[
+  {
+    "page_label": "第1课 认识一下",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "第1课 认识一下",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "生词",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "table",
+        "has_pinyin_column": true,
+        "rows": [
+          [
+            "1",
+            "猜",
+            "cāi",
+            "动",
+            "to guess"
+          ],
+          [
+            "2",
+            "一定",
+            "yídìng",
+            "副/形",
+            "surely; regular"
+          ],
+          [
+            "3",
+            "聪明",
+            "cōngming",
+            "形",
+            "clever"
+          ],
+          [
+            "4",
+            "越来越",
+            "yuè lái yuè",
+            "more and more"
+          ],
+          [
+            "5",
+            "希望",
+            "xīwàng",
+            "动/名",
+            "to hope; hope"
+          ],
+          [
+            "6",
+            "做",
+            "zuò",
+            "动",
+            "to be, to become"
+          ],
+          [
+            "7",
+            "翻译",
+            "fānyì",
+            "名",
+            "interpreter"
+          ],
+          [
+            "8",
+            "公司",
+            "gōngsī",
+            "名",
+            "company"
+          ],
+          [
+            "9",
+            "派",
+            "pài",
+            "动",
+            "to send"
+          ],
+          [
+            "10",
+            "先",
+            "xiān",
+            "副",
+            "first"
+          ],
+          [
+            "11",
+            "然后",
+            "ránhòu",
+            "连",
+            "then"
+          ]
+        ]
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0012.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 255
+      }
+    }
+  },
+  {
+    "page_label": "第 7 课",
+    "blocks": [
+      {
+        "type": "section",
+        "text": "生词",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "12"
+      },
+      {
+        "type": "para",
+        "text": "发音",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "13"
+      },
+      {
+        "type": "para",
+        "text": "关照",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "14"
+      },
+      {
+        "type": "para",
+        "text": "同屋",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "15"
+      },
+      {
+        "type": "para",
+        "text": "一边……一边……",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "16"
+      },
+      {
+        "type": "para",
+        "text": "京剧",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "17"
+      },
+      {
+        "type": "para",
+        "text": "从来",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "18"
+      },
+      {
+        "type": "para",
+        "text": "段",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "19"
+      },
+      {
+        "type": "para",
+        "text": "职员",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "20"
+      },
+      {
+        "type": "para",
+        "text": "华裔",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "21"
+      },
+      {
+        "type": "para",
+        "text": "特别",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "22"
+      },
+      {
+        "type": "para",
+        "text": "为了",
+        "pinyin": true
+      },
+      {
+        "type": "section",
+        "text": "专名",
+        "pinyin": false
+      },
+      {
+        "type": "table",
+        "has_pinyin_column": true,
+        "rows": [
+          [
+            "1",
+            "飞龙",
+            "Fēilóng",
+            "name of a person"
+          ],
+          [
+            "2",
+            "李钟文",
+            "Lǐ Zhōngwén",
+            "name of a person"
+          ],
+          [
+            "3",
+            "韩国",
+            "Hánguó",
+            "the Republic of Korea"
+          ],
+          [
+            "4",
+            "法国",
+            "Fàguó",
+            "France"
+          ],
+          [
+            "5",
+            "望月智子",
+            "Wàngyuè Zhìzǐ",
+            "name of a person"
+          ],
+          [
+            "6",
+            "爱珍",
+            "Àizhēn",
+            "name of a person"
+          ],
+          [
+            "7",
+            "美国",
+            "Měiguó",
+            "U.S.A."
+          ],
+          [
+            "8",
+            "日本",
+            "Rìběn",
+            "Japan"
+          ],
+          [
+            "9",
+            "印度尼西亚",
+            "Yìndùnǐxīyà",
+            "Indonesia"
+          ],
+          [
+            "10",
+            "林福民",
+            "Lín Fúmín",
+            "name of a person"
+          ]
+        ]
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0013.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 548
+      }
+    }
+  }
+]

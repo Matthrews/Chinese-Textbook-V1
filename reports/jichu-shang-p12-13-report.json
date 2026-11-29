@@ -1,0 +1,18 @@
+{
+  "pdf_page_count": 2,
+  "ocr_page_count": 2,
+  "page_count_match": true,
+  "cjk_in_source_lines": 105,
+  "cjk_in_pinyin_docx": 139,
+  "cjk_in_no_pinyin_docx": 139,
+  "cjk_stable": true,
+  "ruby_count": 23,
+  "rubies_single_char": true,
+  "title_ruby_count": 0,
+  "truncated_pages": [],
+  "notes": [
+    "CJK on title/header roles (no ruby): 12",
+    "mode=ai; ocr=ai; embed_page_images=True; cjk_chars≈105"
+  ],
+  "ok": true
+}

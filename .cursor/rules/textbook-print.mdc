@@ -1,0 +1,32 @@
+---
+description: Chinese textbook Word print typography and delivery best practices
+alwaysApply: true
+---
+
+# Textbook print best practice
+
+Follow project `preferences.md` for all textbook `.docx` work.
+
+## Fonts (required)
+
+- Body Chinese: **SimSun** (宋体), **12 pt**
+- Titles / section headers: **SimHei** (黑体)
+- English + ruby pinyin: **Times New Roman** (ruby **10 pt** via face **Times New Roman Bold**; table 拼音列 **11 pt** regular)
+- Expand CJK tracking under ruby (`cjk_spacing_twips≈80`) so wide syllables do not collide
+- Do not use Arial, PingFang, or other UI/screen fonts in deliverables
+
+## Ruby
+
+- Per-character tone-mark OOXML ruby on body Chinese only (phonetic Bold face — ruby only)
+- `rubyAlign=center`, phonetic 10 pt + `Times New Roman Bold`, base 12 pt, `hpsRaise≈30`
+- Vocab-table 拼音 column: plain Latin, syllable spaces (`wèi le`) — not ruby, not bold, not letter-spacing
+- Never set ruby pinyin size ≥ body size (causes crowding)
+- Skip pinyin on titles, section headers, exercise titles, bare numbers, running heads, table headers, vocab 词语+拼音 columns
+
+## Delivery
+
+- Prefer curated OCR markdown → `python -m textbook_ocr.from_md`
+- Deliver `docs/<stem>.docx` + `-no-pinyin` backup; optional `-pinyin` alias
+- Do not embed page-scan images in final Word files
+- Do not print OCR running heads in body; footer left = `Author: Jansen Zhu`, right = English `Vol. N` + Word PAGE
+- AI page OCR is draft-only; finalize via markdown

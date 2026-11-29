@@ -1,0 +1,351 @@
+[
+  {
+    "kind": "page_image",
+    "page": 12,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi200/page-0012.png"
+  },
+  {
+    "kind": "para",
+    "page": 12,
+    "role": "lesson_title",
+    "add_pinyin": false,
+    "text": "第1课 认识一下"
+  },
+  {
+    "kind": "para",
+    "page": 12,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "para",
+    "page": 12,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "table",
+    "page": 12,
+    "has_pinyin_column": true,
+    "rows": [
+      [
+        "1",
+        "猜",
+        "cāi",
+        "动",
+        "to guess"
+      ],
+      [
+        "2",
+        "一定",
+        "yídìng",
+        "副/形",
+        "surely; regular"
+      ],
+      [
+        "3",
+        "聪明",
+        "cōngming",
+        "形",
+        "clever"
+      ],
+      [
+        "4",
+        "越来越",
+        "yuè lái yuè",
+        "more and more"
+      ],
+      [
+        "5",
+        "希望",
+        "xīwàng",
+        "动/名",
+        "to hope; hope"
+      ],
+      [
+        "6",
+        "做",
+        "zuò",
+        "动",
+        "to be, to become"
+      ],
+      [
+        "7",
+        "翻译",
+        "fānyì",
+        "名",
+        "interpreter"
+      ],
+      [
+        "8",
+        "公司",
+        "gōngsī",
+        "名",
+        "company"
+      ],
+      [
+        "9",
+        "派",
+        "pài",
+        "动",
+        "to send"
+      ],
+      [
+        "10",
+        "先",
+        "xiān",
+        "副",
+        "first"
+      ],
+      [
+        "11",
+        "然后",
+        "ránhòu",
+        "连",
+        "then"
+      ]
+    ]
+  },
+  {
+    "kind": "page_image",
+    "page": 13,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi200/page-0013.png"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文12】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "发音"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文13】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "关照"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文14】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "同屋"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文15】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "一边……一边……"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文16】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "京剧"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文17】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "从来"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文18】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "段"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文19】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "职员"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文20】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "华裔"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文21】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "特别"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文22】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "为了"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "专名"
+  },
+  {
+    "kind": "table",
+    "page": 13,
+    "has_pinyin_column": true,
+    "rows": [
+      [
+        "1",
+        "飞龙",
+        "Fēilóng",
+        "name of a person"
+      ],
+      [
+        "2",
+        "李钟文",
+        "Lǐ Zhōngwén",
+        "name of a person"
+      ],
+      [
+        "3",
+        "韩国",
+        "Hánguó",
+        "the Republic of Korea"
+      ],
+      [
+        "4",
+        "法国",
+        "Fàguó",
+        "France"
+      ],
+      [
+        "5",
+        "望月智子",
+        "Wàngyuè Zhìzǐ",
+        "name of a person"
+      ],
+      [
+        "6",
+        "爱珍",
+        "Àizhēn",
+        "name of a person"
+      ],
+      [
+        "7",
+        "美国",
+        "Měiguó",
+        "U.S.A."
+      ],
+      [
+        "8",
+        "日本",
+        "Rìběn",
+        "Japan"
+      ],
+      [
+        "9",
+        "印度尼西亚",
+        "Yìndùnǐxīyà",
+        "Indonesia"
+      ],
+      [
+        "10",
+        "林福民",
+        "Lín Fúmín",
+        "name of a person"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1535 @@
+[
+  {
+    "kind": "page_image",
+    "page": 12,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0012.png"
+  },
+  {
+    "kind": "para",
+    "page": 12,
+    "role": "lesson_title",
+    "add_pinyin": false,
+    "text": "第1课 认识一下"
+  },
+  {
+    "kind": "para",
+    "page": 12,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "para",
+    "page": 12,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "table",
+    "page": 12,
+    "has_pinyin_column": true,
+    "rows": [
+      [
+        "1",
+        "猜",
+        "cāi",
+        "动",
+        "to guess"
+      ],
+      [
+        "2",
+        "一定",
+        "yídìng",
+        "副/形",
+        "surely; regular"
+      ],
+      [
+        "3",
+        "聪明",
+        "cōngming",
+        "形",
+        "clever"
+      ],
+      [
+        "4",
+        "越来越",
+        "yuè lái yuè",
+        "more and more"
+      ],
+      [
+        "5",
+        "希望",
+        "xīwàng",
+        "动/名",
+        "to hope; hope"
+      ],
+      [
+        "6",
+        "做",
+        "zuò",
+        "动",
+        "to be, to become"
+      ],
+      [
+        "7",
+        "翻译",
+        "fānyì",
+        "名",
+        "interpreter"
+      ],
+      [
+        "8",
+        "公司",
+        "gōngsī",
+        "名",
+        "company"
+      ],
+      [
+        "9",
+        "派",
+        "pài",
+        "动",
+        "to send"
+      ],
+      [
+        "10",
+        "先",
+        "xiān",
+        "副",
+        "first"
+      ],
+      [
+        "11",
+        "然后",
+        "ránhòu",
+        "连",
+        "then"
+      ]
+    ]
+  },
+  {
+    "kind": "page_image",
+    "page": 13,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0013.png"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文12】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "发音"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文13】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "关照"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文14】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "同屋"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文15】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "一边……一边……"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文16】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "京剧"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文17】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "从来"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文18】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "段"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文19】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "职员"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文20】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "华裔"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文21】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "特别"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文22】"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "为了"
+  },
+  {
+    "kind": "para",
+    "page": 13,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "专名"
+  },
+  {
+    "kind": "table",
+    "page": 13,
+    "has_pinyin_column": true,
+    "rows": [
+      [
+        "1",
+        "飞龙",
+        "Fēilóng",
+        "name of a person"
+      ],
+      [
+        "2",
+        "李钟文",
+        "Lǐ Zhōngwén",
+        "name of a person"
+      ],
+      [
+        "3",
+        "韩国",
+        "Hánguó",
+        "the Republic of Korea"
+      ],
+      [
+        "4",
+        "法国",
+        "Fàguó",
+        "France"
+      ],
+      [
+        "5",
+        "望月智子",
+        "Wàngyuè Zhìzǐ",
+        "name of a person"
+      ],
+      [
+        "6",
+        "爱珍",
+        "Àizhēn",
+        "name of a person"
+      ],
+      [
+        "7",
+        "美国",
+        "Měiguó",
+        "U.S.A."
+      ],
+      [
+        "8",
+        "日本",
+        "Rìběn",
+        "Japan"
+      ],
+      [
+        "9",
+        "印度尼西亚",
+        "Yìndùnǐxīyà",
+        "Indonesia"
+      ],
+      [
+        "10",
+        "林福民",
+        "Lín Fúmín",
+        "name of a person"
+      ]
+    ]
+  },
+  {
+    "kind": "page_image",
+    "page": 14,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0014.png"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "lesson_title",
+    "add_pinyin": false,
+    "text": "课文 TEXTS"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "飞龙：你好！你叫什么名字？"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李钟文：我叫李钟文。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "飞龙：你好，李钟文！我猜你一定是韩国人。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李钟文：你真聪明！你呢？"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "飞龙：我叫飞龙，法国人，是大学生。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李钟文：你为什么来学汉语？"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "飞龙：去法国的中国人越来越多，【1】我希望以后做汉语翻译。你呢？"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李钟文：是公司派我来学习的。【2】我要先在这儿学习半年，然后在中国工作。【3】"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文2】"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "望月：我叫望月智子，我的发音不太好，请多多关照。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "爱玲：我的中文名字叫爱玲，我是从美国来的。很高兴认识你们。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "望月：我也很高兴。不过我不会说英语。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "爱玲：没关系。这样更好，你们只能说汉语。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "望月：希望我的发音越来越好。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "爱玲：这个暑假，我要一边学汉语，一边学京剧。【4】"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "望月：你会唱京剧吗？我现在没听过京剧，你现在能唱一段吗？"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "爱玲：现在不行，一个月以后吧。到时候一定给你听。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "望月他们班一共有 16 个学生，有日本人、韩国人、美国人、法国人，还有印度尼西亚人。"
+  },
+  {
+    "kind": "para",
+    "page": 14,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "韩国学生李钟文是公司员工，以前在韩国学过一点汉语。"
+  },
+  {
+    "kind": "page_image",
+    "page": 15,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0015.png"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "他觉得汉语一点儿也不难。公司让他明年在北京工作。印度尼西亚学生林福民一天汉语班也没上过，可是他是华裔，他的爸爸妈妈在家里都说汉语，所以他的口语特别好。美国学生爱珍学汉语是为了学京剧。[6]法国学生飞龙是为了以后的工作而翻译。"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【1】去法国的中国人越来越多，……"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "“越来越”表示程度随着时间的推移而发展。例如："
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "① 天气越来越凉快。"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "② 他说汉语说得越来越流利。"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "③ 有的东西越来越便宜，而有的东西越来越贵。"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【2】是公司派我来学习的。"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "“是……”的强调说明做某件事的时间、地点、方式或人（团体）。被强调的必须是已经发生的事情。例如："
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "① 他是今年3月到北京的。（强调时间）"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "② 这本书是在外文书店买的。（强调地点）"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "③ 教室里的灯不是随便开的，（是）飞龙开的。（强调做动作的人）"
+  },
+  {
+    "kind": "para",
+    "page": 15,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "table",
+    "page": 15,
+    "has_pinyin_column": true,
+    "rows": [
+      [
+        "1",
+        "汉语",
+        "hànyǔ",
+        "名",
+        "Chinese (language)"
+      ],
+      [
+        "2",
+        "京剧",
+        "jīngjù",
+        "名",
+        "Peking opera"
+      ],
+      [
+        "3",
+        "流利",
+        "liúlì",
+        "形",
+        "fluent"
+      ],
+      [
+        "4",
+        "便宜",
+        "piányí",
+        "形",
+        "cheap"
+      ],
+      [
+        "5",
+        "贵",
+        "guì",
+        "形",
+        "expensive"
+      ]
+    ]
+  },
+  {
+    "kind": "page_image",
+    "page": 16,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0016.png"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "lesson_title",
+    "add_pinyin": false,
+    "text": "我需要先在这里学习半年，然后在中国工作。"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "课文"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【1】汉语里常用关联词 “先”和“然后”前后呼应，来表示两个事件的顺序。前一 个分句表示先做或发生的事，后一个分句表示后做或发生的事。例如："
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "In Chinese, the adverb “先” is often used before the conjunction “然后”，to indicate the sequence of two events, The first clause expresses the action that has been done first or the event that has taken place first. The second clause expresses the action that has been done or the event that has taken place after it, e.g.,"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "① 昨天我们先参观了天安门，故宫，然后又去了景山，北海。"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "② 你先去喝水，然后再回来，好吗？"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【2】注意：后一个小句有主语时，“然后”一般放在主语的前边。例如："
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "NB: When there is a subject in the second clause, “然后” should go before the subject, e.g.,"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "① 你先看，然后我再看。"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文4】"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【3】“一边……，一边……”表示在同一时间内进行两个或两个以上的动作。例如："
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "In Chinese, two “一边” are often used in conjunction to indicate doing two or more actions at the same time, e.g.,"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "① 妈妈一边做饭，一边跟客人聊天儿。"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "② 飞龙一边弹吉他，一边唱歌。"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【4】注意：句子中的动词必须是可以自主的动作，因此 “他一边受伤，一边脸红了” 这样的句子是错误的。"
+  },
+  {
+    "kind": "para",
+    "page": 16,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "NB: The verbs used in these sentences must be actions that are initiated by the agent himself. It’s wrong to say “他一边受伤，一边脸红了”。"
+  },
+  {
+    "kind": "page_image",
+    "page": 17,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0017.png"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "课文"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "他觉得汉语一点儿也不难。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "“——也/都+不/没——”用来强调对某种动作、行为或某种性质的否定。数词“——”后是量词或“量词+名词”，也可以是动量词。“——”前有时可以用介词“在”。例如："
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "① 马先生中国之前学过汉语，一个字也/都不认识。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "② 西安铁路一次也/都没去过。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "③ 这两只他一点儿也/都没吃。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "④ 这书也就连一本都没有看完。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文6】"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "“为了”常用在前一分句的开始表示目的，后一分句表示为达到这一目的而采取的行动。例如："
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "① 为了让女孩专心工作，老人每天去女孩家里帮她做家务。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "② 为了学汉语，很多外国人来到中国。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "有时也可以先说所采取的行动，再用“是为了”引出这一行动的目的。例如："
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "③ 她不吃肉是为了减肥。"
+  },
+  {
+    "kind": "para",
+    "page": 17,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "④ 复习是为了记住学过的东西。"
+  },
+  {
+    "kind": "page_image",
+    "page": 18,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0018.png"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "练习"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "选择两个合适的词语，用 “先……，然后……” 造句 Choose two suitable words, then make a sentence using “先……，然后……”"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "note_example",
+    "add_pinyin": false,
+    "text": "例 Example"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "上课 去看京剧\n→ 明天我先去上课，然后去看京剧。"
+  },
+  {
+    "kind": "table",
+    "page": 18,
+    "has_pinyin_column": false,
+    "rows": [
+      [
+        "复习",
+        "预习",
+        "喝酒",
+        "吃饭"
+      ],
+      [
+        "买火车票",
+        "想好去哪儿",
+        "去商店买东西",
+        "出去办点儿事"
+      ],
+      [
+        "跟朋友一起吃饭",
+        "学新课",
+        "去邮局寄信"
+      ]
+    ]
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文2】"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "用 “一边……，一边……” 改写句子 Rewrite the following sentences using “一边……，一边……”"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "1. 林福民喜欢写汉字的时候听音乐。"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "2. 主人去开门，问：“谁呀？”"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "3. 望月打扫房间的时候唱歌。"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "4. 爸爸喜欢看着电视吃饭。"
+  },
+  {
+    "kind": "para",
+    "page": 18,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "5. 出租车（chūzūchē，taxi）司机（sījī，driver）开车的时候常常跟客人说话。"
+  },
+  {
+    "kind": "page_image",
+    "page": 19,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0019.png"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "lesson_title",
+    "add_pinyin": false,
+    "text": "三、用“是……”的”介绍这组画"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "课文"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文2】"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文4】"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【1】描述这些图片"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "为了解释，星期一小张和小李去上海了。今天中午他们回到北京。下了火车，两个人都累了。他们一边想先，然后。"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "练习"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "用“——都/也+不/没……”对话"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "1.A: 你喜欢听中国歌吗？ B: 喜欢，可是歌词（gécí, lyrics）……"
+  },
+  {
+    "kind": "para",
+    "page": 19,
+    "role": "note_example",
+    "add_pinyin": true,
+    "text": "2.A: 昨天你睡得好吗？ B: 昨天晚上我上有人开会，声音很大，我……"
+  },
+  {
+    "kind": "page_image",
+    "page": 20,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0020.png"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "A: 今天听写单词，谁的成绩最好？"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "B: 大卫___________________________，得了100分。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文4】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "A: 你们这家冬天冷不冷？"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "B: _____________________________，穿一件材料外套（wàitào，jacket）就可以了。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "A: 昨天开会的时候，校长（xiàozhǎng，president）说了什么？"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "B: 他觉得太快，__________________________。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "六，用“为了”或“是为了”改写句子 Rewrite the sentences using “为了” or “是为了”"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "爱珍想唱好京剧，每天很早就起床练习。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文2】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "金美英请假（qǐng jià，to ask for leave）回国，去参加姐姐的婚礼（hūnlǐ，wedding）。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "妈妈经常自己做衣服，这样可以少花钱。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文4】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "李钟文学会汉语以后要在中国工作。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "望月每星期给妈妈打一次电话，这样妈妈就不会担心（dānxīn，to worry）了。"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文6】"
+  },
+  {
+    "kind": "para",
+    "page": 20,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "飞龙想交中国朋友，他努力地练习口语。"
+  },
+  {
+    "kind": "page_image",
+    "page": 21,
+    "image": "/Users/opsmind/Downloads/Chinese Textbook V1/cache/pages/汉语口语速成-基础篇-上册-第3版_0e8964e4a635_dpi220/page-0021.png"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "lesson_title",
+    "add_pinyin": false,
+    "text": "第 7 课"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "生词"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "你__________________________我是哪个人。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文2】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "学校__________________________他去美国学习。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "他__________________________能在IBM公司工作。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文4】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "每天工作__________________________以后，他都要听会儿音乐。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "我__________________________去买东西，然后回宿舍。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文6】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "那家公司__________________________大。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文7】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "来北京以后，她__________________________没去看过电影。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文8】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "他__________________________不喝咖啡（kāfēi, coffee），他喝茶。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "section_header",
+    "add_pinyin": false,
+    "text": "会话"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "note_header",
+    "add_pinyin": false,
+    "text": "【1】完成下列对话（李钟文和班里的同学在一起谈话）"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": false,
+    "text": "Complete the following dialogue (Li Zhongwen is having a conversation with his classmate)"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文1】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李 钟 文：你好！我叫李钟文，韩国人。你呢？"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文2】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李的同学：__________________________很高兴。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文3】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李 钟 文：__________________________也__________________________你的汉语怎么样？在学的？"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文4】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李的同学：__________________________你的汉语__________________________？"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文5】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李 钟 文：是在韩国学的，不太好。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文6】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李的同学：在这儿学完以后，你打算去哪里？"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文7】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李 钟 文：学完以后，我先回国看看家里人，__________________________你呢？"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文8】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李的同学：我打算__________________________，然后__________________________。"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "text_block_mark",
+    "add_pinyin": false,
+    "text": "【文9】"
+  },
+  {
+    "kind": "para",
+    "page": 21,
+    "role": "body",
+    "add_pinyin": true,
+    "text": "李 钟 文：嗯，要上课了，__________________________再聊（liáo, to chat）吧。"
+  }
+]

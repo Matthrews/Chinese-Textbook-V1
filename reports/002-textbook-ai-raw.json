@@ -1,0 +1,1302 @@
+[
+  {
+    "page_label": "第2课 吃点儿什么",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "第2课 吃点儿什么",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "生词",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "table",
+        "has_pinyin_column": true,
+        "rows": [
+          [
+            "1",
+            "饭馆儿",
+            "fànguǎnr",
+            "名",
+            "restaurant"
+          ],
+          [
+            "2",
+            "好吃",
+            "hǎochī",
+            "形",
+            "delicious"
+          ],
+          [
+            "3",
+            "便宜",
+            "piányi",
+            "形",
+            "cheap"
+          ],
+          [
+            "4",
+            "菜单",
+            "càidān",
+            "名",
+            "menu"
+          ],
+          [
+            "5",
+            "——就……",
+            "yī…jiù…",
+            "once"
+          ],
+          [
+            "6",
+            "头疼",
+            "tóuténg",
+            "to have a headache"
+          ],
+          [
+            "7",
+            "点",
+            "diǎn",
+            "动",
+            "to order (dishes)"
+          ],
+          [
+            "8",
+            "拿手",
+            "náshǒu",
+            "形",
+            "skillful"
+          ],
+          [
+            "9",
+            "味儿",
+            "wèi'r",
+            "名",
+            "taste"
+          ],
+          [
+            "10",
+            "腻",
+            "nì",
+            "形",
+            "oily"
+          ],
+          [
+            "11",
+            "挺",
+            "tǐng",
+            "副",
+            "quite"
+          ]
+        ]
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0022.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 259
+      }
+    }
+  },
+  {
+    "page_label": "第2课",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "第2课",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "生词",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "12"
+      },
+      {
+        "type": "text_mark",
+        "number": "13"
+      },
+      {
+        "type": "text_mark",
+        "number": "14"
+      },
+      {
+        "type": "text_mark",
+        "number": "15"
+      },
+      {
+        "type": "text_mark",
+        "number": "16"
+      },
+      {
+        "type": "text_mark",
+        "number": "17"
+      },
+      {
+        "type": "text_mark",
+        "number": "18"
+      },
+      {
+        "type": "text_mark",
+        "number": "19"
+      },
+      {
+        "type": "text_mark",
+        "number": "20"
+      },
+      {
+        "type": "text_mark",
+        "number": "21"
+      },
+      {
+        "type": "text_mark",
+        "number": "22"
+      },
+      {
+        "type": "text_mark",
+        "number": "23"
+      },
+      {
+        "type": "text_mark",
+        "number": "24"
+      },
+      {
+        "type": "text_mark",
+        "number": "25"
+      },
+      {
+        "type": "text_mark",
+        "number": "26"
+      },
+      {
+        "type": "text_mark",
+        "number": "27"
+      },
+      {
+        "type": "text_mark",
+        "number": "28"
+      },
+      {
+        "type": "text_mark",
+        "number": "29"
+      },
+      {
+        "type": "section",
+        "text": "菜名",
+        "pinyin": false
+      },
+      {
+        "type": "table",
+        "has_pinyin_column": true,
+        "rows": [
+          [
+            "1",
+            "水煮牛肉",
+            "shuǐ zhǔ niúròu",
+            "poached sliced beef in hot chili oil"
+          ],
+          [
+            "2",
+            "酸辣土豆丝",
+            "suān là tǔdòusī",
+            "chili and sour potato"
+          ],
+          [
+            "3",
+            "京酱肉丝",
+            "jīngjiàng ròusī",
+            "shredded pork in sweet bean sauce"
+          ],
+          [
+            "4",
+            "糖醋里脊",
+            "tángcù lǐjǐ",
+            "sweet and sour tenderloin"
+          ],
+          [
+            "5",
+            "西红柿鸡蛋汤",
+            "xīhóngshì jīdàn tāng",
+            "tomato and egg soup"
+          ]
+        ]
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0023.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 428
+      }
+    }
+  },
+  {
+    "page_label": "吃点儿什么 · 13",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "课文 TEXTS",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "刘 袁：这家饭馆儿的饭菜又好吃又便宜。 【1】这是菜单，你们喜欢吃什么？",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "飞 龙：我一看汉语菜单就头疼， 【2】老师您先点吧。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "刘 袁：行，我先点一个吧。他们这儿有个拿手菜叫水煮牛肉。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "飞 龙：味儿怎么样？辣不辣？",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "刘 袁：挺好吃的， 【3】一点儿也不辣，可是有点儿麻。你们吃得了吗？ 【4】",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "李钟文：吃得了，我喜欢吃辣的，越辣我越喜欢。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "望 月：是吗？那再来个酸辣土豆丝，让你再多吃一点儿。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "飞 龙：甜味儿的菜有没有？我喜欢吃甜的。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "刘 袁：京酱肉丝是甜味儿的，是地道的北京风味。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "李钟文：我吃过一个菜，叫“糖醋里脊”，又甜又酸，你一定喜欢。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "望 月：菜饺了，太多了咱们吃不了了。再要个西红柿鸡蛋汤怎么样？",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "飞 龙：好的。咱们喝点儿什么？",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "李钟文：啤酒！这么热的天，当然要喝冰啤酒了。",
+        "pinyin": true
+      },
+      {
+        "type": "para",
+        "text": "刘 袁：我一喝啤酒就头疼，脸红，我和望月喝点果汁吧。",
+        "pinyin": true
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0024.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 592
+      }
+    }
+  },
+  {
+    "page_label": "第 2 课",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "第 2 课",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "李钟文：行，不过，得光喝点儿啤酒，然后再喝果汁。飞龙：对，一边喝中国啤酒，一边吃中国菜，一边说中国话，我们的汉语会越来越流利。",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "星期五晚上，李钟文和同学一起去吃晚饭。他们去了学校旁边的一家饭馆儿。那儿人又干净又快，环境很舒适。在学校附近的饭馆儿里，那儿的客人总是最多。留学生都喜欢在那儿吃饭，有时候去晚了，就没有座位了。",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "para",
+        "text": "吃完以后，同学们觉得那儿的服务员又热情又周到，菜的味道也确实不错，就是有一点点贵。",
+        "pinyin": false
+      },
+      {
+        "type": "note_header",
+        "number": "1",
+        "text": "这家饭馆儿的饭菜又好吃又便宜。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "汉语里用“又……又……”来连接并列的动词（动词短语）或形容词（形容词短语），可以用来强调两种情况或特性同时存在。例如：",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "① 女儿要去北京上大学了，妈妈心里又高兴又难过。",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "② 孩子们高兴极了，又唱又跳。",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "③ 去饭馆儿吃饭想吃得好，又花钱又多。",
+        "pinyin": false
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0025.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 464
+      }
+    }
+  },
+  {
+    "page_label": "吃点儿什么",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "我一看汉语菜单就头疼。",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "课文",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "在“—— + 情况1，就 + 情况2”里，情况1是条件，情况2是紧接着出现的结果。例如：",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "① 我一喝水就会胖子。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "② 天气一热，我就不想吃饭。",
+        "pinyin": true
+      },
+      {
+        "type": "note_header",
+        "number": "1",
+        "text": "注意：",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "（1）“一”和“就”都是副词，应放在主语的后边，谓语的前边。上边例子里“头疼”是主谓短语作谓语。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "NB: “——” 和 “就” are both adverbs and should be placed after the subject and before the predicate. In the examples above, “头疼” is subject-predicate constructions used as predicates.",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "（2）“他一进屋就睡觉了”不是条件复句，“——就——”只表示两个动作紧接着发生，再比如：",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "“他一进屋就睡觉了” is not a conditional compound sentence. “——就——” have indicates one action takes place immediately after another, e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "③ 小王一吃饭就出去。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "④ 我一到中国就给爸爸打了一个电话。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "section",
+        "text": "注释",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "“挺”，副词，“很”的意思，表示程度高，口语常用。后边可以加“的”。例如：",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "“挺”，an adverb, has the same meaning as “很” expressing a high degree. It is often used in spoken Chinese. One can add “的” after it, e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "① 这东西挺好（的），就是有点儿贵。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "② 他挺想去（的），可是没有时间。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "③ 今天挺凉快（的），他们可以去打球。",
+        "pinyin": true
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0026.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 655
+      }
+    }
+  },
+  {
+    "page_label": "第 2 课",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "你们吃得了吗？",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "课文",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "“J”在这里读liǔo。“动词 + 得了/不了”有两个意思：",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "“J” is pronounced \"liǔo\". \"Verb + 得了/不了\" has two meanings:",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "（1）“得了”和“不了”是可补语，“动词 + 得了/不了”表示可能/不可能做某事。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "(1) \"得了\" and \"不了\" are the complements of potential. The construction \"verb + 得了/不了\" indicates it's possible / impossible to do something, e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "① 有点儿辣，你吃得了吗？",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "② 爱吃辣的，今天上不上辣了。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "③ 我看明天要下雨，愿和固还去得了吗？",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "④ 太热的字我现在说不了。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "para",
+        "text": "（2）“J”表示“完”，“动词 + 得/不 + J”表示能/不能做某事。例如：",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "(2) \"J\" indicates \"completion\". The construction \"verb + 得/不 + J\" indicates \"being able / unable to finish doing something\", e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "⑤ 太多了他们吃不了。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "⑥ 今天的工作有点儿多，我一个人做不了。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "⑦ 你唱得这么多喝酒吗？",
+        "pinyin": true
+      },
+      {
+        "type": "section",
+        "text": "注释",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "4"
+      },
+      {
+        "type": "para",
+        "text": "越……越……表示在程度上随着前者的加深而加深。例如：",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "The structure \"越……越……\" indicates that the latter situation is getting deeper with the former, e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "① 雨越下越大了。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "② 我越想越觉得有意思。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "③ 大人越批评，孩子越不听话。",
+        "pinyin": true
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0027.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 712
+      }
+    }
+  },
+  {
+    "page_label": "吃点儿什么",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "6 就是有一点点成。",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "生词",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "“有一点点”比“有（一）点儿”程度更轻。例如：",
+        "pinyin": false
+      },
+      {
+        "type": "english",
+        "text": "The degree indicated by “有一点点” is a bit lower than that by “有（一）点儿”, e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "① 我们的教室很安静，就是有一点点热。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "② 在这几住不错，就是有一点点远。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "“一点点”和“一点儿”的用法与上面类似，“一点点”比“一点儿”所指数量更少。",
+        "pinyin": false
+      },
+      {
+        "type": "english",
+        "text": "The case is the same for “一点点” and “一点儿”. The approximate number indicated by “一点儿” is much less than that indicated by “一点点”, e.g.,",
+        "pinyin": false
+      },
+      {
+        "type": "example",
+        "text": "③ 再给我一点点时间就够了。",
+        "pinyin": true
+      },
+      {
+        "type": "example",
+        "text": "④ 她只喝了一点点，头就晕了。",
+        "pinyin": true
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0028.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 362
+      }
+    }
+  },
+  {
+    "page_label": "第2课",
+    "blocks": [
+      {
+        "type": "section",
+        "text": "练习",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "用括号里的词语加上“又……又……”回答问题 Answer the questions with the words in the brackets and “又……又……”",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "note_header",
+        "number": "1",
+        "text": "林福民普通话说得怎么样？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "A: 林福民普通话说得怎么样？\nB: ------------------------------------。 (清楚 流利)",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "note_header",
+        "number": "2",
+        "text": "小玉的爱人会做饭吗？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "A: 小玉的爱人会做饭吗？\nB: ------------------------------------。 (快 好)",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "note_header",
+        "number": "3",
+        "text": "老张为什么喜欢钓鱼 (dīyú, to go fishing) ？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "A: 老张为什么喜欢钓鱼 (dīyú, to go fishing) ？\nB: ------------------------------------。 (能吃新鲜<xīnxiān, fresh>的鱼 能锻炼身体)",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "4"
+      },
+      {
+        "type": "note_header",
+        "number": "4",
+        "text": "你中午怎么总是吃方便面 (fāngbiànmiàn, instant noodles) ？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "A: 你中午怎么总是吃方便面 (fāngbiànmiàn, instant noodles) ？\nB: ------------------------------------。 (省<shěng, to save>时间 省钱)",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "5"
+      },
+      {
+        "type": "note_header",
+        "number": "5",
+        "text": "李钟文最近怎么样？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "A: 李钟文最近怎么样？\nB: ------------------------------------。 (要上班 要学汉语)",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "二、用下边的词语说出合适的句子 Make suitable sentences using the given words",
+        "pinyin": false
+      },
+      {
+        "type": "table",
+        "has_pinyin_column": false,
+        "rows": [
+          [
+            "到星期天",
+            "喝啤酒",
+            "生气",
+            "有舞会",
+            "有人请吃饭",
+            "去钓鱼",
+            "想睡觉",
+            "去公园",
+            "参加",
+            "高兴"
+          ]
+        ]
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0029.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 638
+      }
+    }
+  },
+  {
+    "page_label": "吃点儿什么 · 19",
+    "blocks": [
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "section",
+        "text": "课文",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "三、下边的事情都是小张今天做的，你可以选择两件事用“——就——”连接起来。试一试，越多越好 All the following things are done by Xiao Zhang. Connect two of them using “——就——” to make a sentence, the more sentences, the better",
+        "pinyin": false
+      },
+      {
+        "type": "table",
+        "has_pinyin_column": false,
+        "rows": [
+          [
+            "上课",
+            "下课",
+            "进教室",
+            "去图书馆",
+            "起床",
+            "坐下",
+            "去吃饭",
+            "吃完饭"
+          ]
+        ]
+      },
+      {
+        "type": "section",
+        "text": "练习",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "四、用“动词 + 得 / 不 + 了”改写句子 Rewrite each sentence using “verb + 得 / 不 + 了”",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "这么多菜，我吃不完。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "我的汉语水平不高，不能学C班的课本。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "para",
+        "text": "我一个人不能拿这么多书。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "4"
+      },
+      {
+        "type": "para",
+        "text": "你能喝完10瓶啤酒吗？",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "5"
+      },
+      {
+        "type": "para",
+        "text": "四川（Sìchuān，a province in Southwest China）菜很辣，我不能吃。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "6"
+      },
+      {
+        "type": "para",
+        "text": "这个箱子不重，我能拿。",
+        "pinyin": true
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0030.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 472
+      }
+    }
+  },
+  {
+    "page_label": "第2课",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "第2课",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "课文",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "他讲话的声音太小了，我一点儿也听不清。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "王老师说话既慢又清楚，",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "para",
+        "text": "我把钥匙（yàoshi，key）放在书包里，可是。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "4"
+      },
+      {
+        "type": "para",
+        "text": "师傅，我明天要骑车去长城，——？",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "5"
+      },
+      {
+        "type": "para",
+        "text": "这本书太厚（hòu，thick）了，——。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "6"
+      },
+      {
+        "type": "para",
+        "text": "这件衣服上有很多菜汤，——？",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "你说得——，我当然听得懂。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "你说得——，我一点儿也听不懂。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "para",
+        "text": "这件东西——，我当然拿得了。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "4"
+      },
+      {
+        "type": "para",
+        "text": "这些东西——，我拿不下了。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "5"
+      },
+      {
+        "type": "para",
+        "text": "他骑车——，半个小时一定到不了。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "6"
+      },
+      {
+        "type": "para",
+        "text": "老师给我们的作业——，今天晚上一定做不完。",
+        "pinyin": true
+      },
+      {
+        "type": "section",
+        "text": "练习",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "1"
+      },
+      {
+        "type": "para",
+        "text": "这题问题真让人——。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "2"
+      },
+      {
+        "type": "para",
+        "text": "家里有——的东西，妈妈总是先让孩子吃。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "3"
+      },
+      {
+        "type": "para",
+        "text": "在这儿生活一点儿也不——。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "4"
+      },
+      {
+        "type": "para",
+        "text": "他最——的中国歌是《月亮代表我的心》。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "5"
+      },
+      {
+        "type": "para",
+        "text": "我们学校里有树，有草，有花，——。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "6"
+      },
+      {
+        "type": "para",
+        "text": "这种葡萄酒的——。",
+        "pinyin": true
+      },
+      {
+        "type": "text_mark",
+        "number": "7"
+      },
+      {
+        "type": "para",
+        "text": "他在北京住了几年，汉语说得很——。",
+        "pinyin": true
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0031.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 781
+      }
+    }
+  },
+  {
+    "page_label": "吃点儿什么",
+    "blocks": [
+      {
+        "type": "text_mark",
+        "number": "8"
+      },
+      {
+        "type": "para",
+        "text": "林福民住在学校。每天走路来上课。",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "9"
+      },
+      {
+        "type": "para",
+        "text": "我们楼里的服务员服务非常。",
+        "pinyin": false
+      },
+      {
+        "type": "text_mark",
+        "number": "10"
+      },
+      {
+        "type": "para",
+        "text": "他【2】不知道，你告诉他吧。",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "会话",
+        "pinyin": false
+      },
+      {
+        "type": "section",
+        "text": "DIALOGUE",
+        "pinyin": false
+      },
+      {
+        "type": "note_header",
+        "number": "1",
+        "text": "完成下列对话（林福民和他的朋友在饭馆儿里）",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "dialogue (Lin fumin and his friend in a restaurant)",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：你们就在这儿吃吧，这家的饭菜__________。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林的朋友：行。我__________，还是你点吧。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：这样吧，__________问问服务员小姐，然后__________。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "服务员：二位，吃点儿什么？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：拿手菜，好吗？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "服务员：__________。请问，辣的__________？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：不知，太__________。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "服务员：你们来一个__________，有一点点__________。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：行。有没有不辣的？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "服务员：__________不错，是__________的，就是__________。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：没关系。我爱吃__________。再来一个汤。",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "服务员：__________？",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "林 福 民：饺子。我们就两个__________。",
+        "pinyin": false
+      },
+      {
+        "type": "note_header",
+        "number": "2",
+        "text": "林福民和他的朋友谈这家饭馆儿和这儿的饭菜",
+        "pinyin": false
+      },
+      {
+        "type": "para",
+        "text": "Talk about the restaurant and the dishes here with your friend as if you were Lin Fumin",
+        "pinyin": false
+      }
+    ],
+    "_meta": {
+      "model": "gpt-4o-mini",
+      "image": "page-0032.png",
+      "usage": {
+        "prompt_tokens": 37386,
+        "completion_tokens": 666
+      }
+    }
+  }
+]

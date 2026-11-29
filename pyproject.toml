@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textbook-ocr"
+version = "1.0.0"
+description = "Scanned Chinese textbook PDF → editable Word with ruby pinyin"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pypdfium2>=4.30.0",
+  "python-docx>=1.1.0",
+  "pypinyin>=0.53.0",
+  "Pillow>=10.0.0",
+  "lxml>=4.9.0",
+  "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+pymupdf = ["pymupdf>=1.24.0"]
+paddle = ["paddleocr>=2.7.0", "paddlepaddle>=2.6.0"]
+easyocr = ["easyocr>=1.7.0"]
+tesseract = ["pytesseract>=0.3.10"]
+all = [
+  "pymupdf>=1.24.0",
+  "paddleocr>=2.7.0",
+  "paddlepaddle>=2.6.0",
+  "easyocr>=1.7.0",
+  "pytesseract>=0.3.10",
+]
+
+[project.scripts]
+textbook-ocr = "textbook_ocr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

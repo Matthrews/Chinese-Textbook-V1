@@ -1,0 +1,26 @@
+# Core pipeline
+pypdfium2>=4.30.0
+python-docx>=1.1.0
+pypinyin>=0.53.0
+Pillow>=10.0.0
+lxml>=4.9.0
+# Optional: pymupdf>=1.24.0
+
+# OCR engines (install at least one)
+# Preferred for Chinese textbooks:
+paddleocr>=2.7.0
+paddlepaddle>=2.6.0
+
+# Fallback OCR
+easyocr>=1.7.0
+pytesseract>=0.3.10
+# macOS native OCR (recommended on Python 3.14)
+pyobjc-framework-Vision>=10.0
+pyobjc-framework-Quartz>=10.0
+
+# AI page OCR (智增增 / OpenAI-compatible)
+openai>=1.40.0
+
+# CLI / utilities
+tqdm>=4.66.0
+click>=8.1.0

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+.DS_Store
+cache/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+# Keep folder placeholders; ignore large binaries by default if desired
+# internal/*.pdf
+docs/
